@@ -1,0 +1,2 @@
+# The CSV is part of the list, whatever the parent folder ignores.
+!data/*.csv
