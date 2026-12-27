@@ -2539,7 +2539,7 @@
     {
       "name": "RankInPublic",
       "url": "https://rankinpublic.xyz/",
-      "submitUrl": "https://rankinpublic.xyz/",
+      "submitUrl": "https://rankinpublic.xyz/agents",
       "kind": "launch site",
       "free": "yes",
       "linkBack": "not published",
