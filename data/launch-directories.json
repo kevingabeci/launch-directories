@@ -1185,12 +1185,12 @@
       "url": "https://devhunt.org/",
       "submitUrl": "https://devhunt.org/",
       "kind": "launch site",
-      "free": "not published",
+      "free": "yes",
       "linkBack": "not published",
-      "paid": "$199/week",
-      "link": "dofollow",
-      "source": "https://devhunt.org/tool/sandscape",
-      "note": "developer tools"
+      "paid": "$49 one-time",
+      "link": "varies",
+      "source": "https://devhunt.org/faq",
+      "note": "free listing is nofollow; a paid launch is dofollow"
     },
     {
       "name": "DevTool.io",
@@ -3024,9 +3024,9 @@
       "free": "yes",
       "linkBack": "not published",
       "paid": "$15 one-time",
-      "link": "dofollow",
-      "source": "https://spiff.store/tools/alloy",
-      "note": ""
+      "link": "varies",
+      "source": "https://spiff.store/submit-tool",
+      "note": "The free listing is nofollow, the paid one is dofollow."
     },
     {
       "name": "Sprout24",

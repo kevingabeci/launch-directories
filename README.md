@@ -12,15 +12,15 @@ Search and filter the same list at https://toolindex.net/launch-directories
 | | Sites |
 | --- | --- |
 | Checked | 337 |
-| Say they have a free plan | 160 |
+| Say they have a free plan | 161 |
 | Free plan asks for a link back | 85 |
 | Ask for a link back only for a followed link | 9 |
 | Paid only | 26 |
-| Followed (dofollow) link seen | 124 |
+| Followed (dofollow) link seen | 122 |
 | Nofollow link seen | 48 |
-| Link type varies | 40 |
+| Link type varies | 42 |
 
-153 sites show a one-off price in US dollars. The middle one is $19.
+154 sites show a one-off price in US dollars. The middle one is $19.
 
 ## How to read it
 
@@ -142,7 +142,7 @@ Search and filter the same list at https://toolindex.net/launch-directories
 | [SaaS AI Tools](https://saasaitools.com/) | Yes | Not published | $67 one-time | dofollow | [Submit](https://saasaitools.com/select-listing-type/) |
 | [SeeWhatNewAI](https://www.seewhatnewai.com/) | Yes | Not needed | $10 one-time | dofollow | [Submit](https://www.seewhatnewai.com/submit) |
 | [ShowMeBestAI](https://showmebest.ai/) | Yes | Not published | $9.99 one-time | varies | [Submit](https://showmebest.ai/submit) |
-| [Spiff.store](https://spiff.store/) | Yes | Not published | $15 one-time | dofollow | [Submit](https://spiff.store/submit-tool) |
+| [Spiff.store](https://spiff.store/) | Yes | Not published | $15 one-time | varies | [Submit](https://spiff.store/submit-tool) |
 | [Submit AI Tools](https://submitaitools.org/) | Yes | Not published | not published | dofollow | [Submit](https://submitaitools.org/submitx-net/) |
 | [ThatsMyAI](https://thatsmy.ai/) | Yes | Not published | $49.99 | nofollow | [Submit](https://thatsmy.ai/submit-tool) |
 | [The AI Library](https://www.theailibrary.co/) | Yes | Not published | £49 one-time | dofollow | [Submit](https://www.theailibrary.co/) |
@@ -183,7 +183,7 @@ Search and filter the same list at https://toolindex.net/launch-directories
 | [DailyPings](https://dailypings.com/) | Yes | Needed | $19 one-time | dofollow | [Submit](https://dailypings.com/submit) |
 | [DanielLaunches](https://daniellaunches.com/) | Yes | Needed | $9.99 one-time | varies | [Submit](https://daniellaunches.com/submit) |
 | [Days Launch](https://dayslaunch.com/) | Yes | Needed | $9.9 | could not check | [Submit](https://dayslaunch.com/submit) |
-| [DevHunt](https://devhunt.org/) | Not published | Not published | $199/week | dofollow | [Submit](https://devhunt.org/) |
+| [DevHunt](https://devhunt.org/) | Yes | Not published | $49 one-time | varies | [Submit](https://devhunt.org/) |
 | [EarlyHunt](https://earlyhunt.com/) | Yes | Needed | $29 one-time | nofollow | [Submit](https://earlyhunt.com/submit) |
 | [EasyLaunch](https://www.easylaunch.dev/) | Could not check | Could not check | could not check | could not check | [Submit](https://easylaunch.dev/) |
 | [Fazier](https://fazier.com/) | Yes | Needed | $29 one-time | dofollow | [Submit](https://fazier.com/submit) |
